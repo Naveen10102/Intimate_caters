@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Delicious catering for weddings, family celebrations and corporate events.">
+  <title>Intimate Catering | Celebrations, Weddings & Events</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Intimate Catering home">
+      <svg class="brand-mark" viewBox="0 0 64 64" role="img" aria-label="Chef holding a serving dish">
+        <circle cx="32" cy="32" r="30" fill="#fff" stroke="#bd683f" stroke-width="2"/>
+        <path d="M20 23c0-8 5-13 12-13s12 5 12 13" fill="#25251f"/>
+        <circle cx="27" cy="18" r="7" fill="#25251f"/><circle cx="37" cy="18" r="7" fill="#25251f"/>
+        <path d="M22 23c1-6 4-9 10-9s9 3 10 9v7H22z" fill="#f7efe4"/>
+        <circle cx="28" cy="28" r="1.4" fill="#25251f"/><circle cx="36" cy="28" r="1.4" fill="#25251f"/>
+        <path d="M29 33c2 2 4 2 6 0" fill="none" stroke="#25251f" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M19 40c3-5 7-7 13-7s10 2 13 7l4 11H15z" fill="#25251f"/>
+        <path d="M17 43h30l-3 7H20z" fill="#bd683f"/>
+        <path d="M13 43h38" fill="none" stroke="#25251f" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M23 39c5 3 13 3 18 0" fill="none" stroke="#f7efe4" stroke-width="2"/>
+      </svg>
+      <span data-business-name>Intimate Catering</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="navLinks">
+      <a href="#home">Home</a><a href="#menu">Our Menu</a><a href="#events">Catering</a><a href="#about">About</a><a class="nav-cta" href="#contact">Enquire Now</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">GOOD FOOD. GREAT MEMORIES.</p>
+        <h1>Make every<br><em>occasion</em> delicious.</h1>
+        <p class="hero-text">Thoughtfully curated combo menus, warm hospitality and memorable flavours for every celebration.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#menu">Explore the menu</a><a class="text-link" href="#contact">Plan your event <span>→</span></a></div>
+        <div class="hero-note"><span class="dot"></span> Weddings · Family events · Corporate gatherings</div>
+      </div>
+      <div class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=1200&q=85" alt="Indian meal served on a table">
+        <div class="photo-label"><strong>Made with care</strong><span>From our kitchen to your celebration</span></div>
+      </div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <p class="eyebrow">A LITTLE ABOUT US</p>
+      <h2>Food that brings<br>everyone <em>together.</em></h2>
+      <p>We bring people together with flavourful food, generous portions and warm hospitality. Tell us what you're celebrating and we'll help you plan a menu your guests will remember.</p>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <div><p class="eyebrow">CURATED COMBO PACKAGES</p><h2>Our <em>menu</em></h2></div>
+        <p>Choose a complete menu for your celebration.<br><span>Minimum 30 pax · Final pricing confirmed with your event details.</span></p>
+      </div>
+      <div class="menu-filters" id="menuFilters"></div>
+      <div class="menu-grid" id="menuGrid"></div>
+      <p class="menu-footnote">Package contents are taken from the Intimate Caterers menu. Final availability and customisation will be confirmed by the team.</p>
+    </section>
+
+    <section class="events-section" id="events">
+      <div class="events-photo"><img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1200&q=85" alt="Beautifully arranged event dining table"></div>
+      <div class="events-copy"><p class="eyebrow">MADE FOR YOUR MOMENT</p><h2>One table.<br><em>Many occasions.</em></h2>
+        <div class="event-list"><div><span>01</span><p><strong>Weddings & receptions</strong><small>Celebrate with a menu made for your big day.</small></p></div>
+        <div><span>02</span><p><strong>Birthdays & family functions</strong><small>Good food for the people closest to you.</small></p></div>
+        <div><span>03</span><p><strong>Corporate events</strong><small>Reliable catering for meetings and gatherings.</small></p></div></div>
+        <a class="button button-dark" href="#contact">Discuss your event</a>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div><p class="eyebrow">LET'S PLAN SOMETHING GOOD</p><h2>Have an event<br>coming <em>up?</em></h2><p>Share a few details and we'll get back to you.</p></div>
+      <form id="enquiryForm">
+        <label>Your name<input id="customerName" type="text" placeholder="Enter your name" required></label>
+        <label>Event type<select id="eventType"><option>Wedding</option><option>Birthday</option><option>Family function</option><option>Corporate event</option><option>Other</option></select></label>
+        <label>Number of guests<input id="guestCount" type="number" min="1" placeholder="Approx. guest count"></label>
+        <label>Message<textarea id="message" rows="3" placeholder="Event date, location and your requirements"></textarea></label>
+        <button class="button button-primary" type="submit">Send enquiry on WhatsApp ↗</button>
+        <small class="form-hint">This opens WhatsApp with your enquiry. No details are stored on this website.</small>
+      </form>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">✦</span><span data-business-name>Intimate Catering</span></a><p>Good food, shared moments.</p><div class="footer-contact"><span data-phone>+91 94440 10599</span><span data-location>Chennai, Tamil Nadu</span></div><small>© <span id="year"></span> <span data-business-name>Intimate Catering</span>. All rights reserved.</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
